@@ -1,0 +1,2 @@
+qui ci dovrebbero essere 3 file csv contenenti quello con tutte le ennuple
+quello con metà e quello con un quarto. (File troppo pesanti per git)
